@@ -1,4 +1,4 @@
-# Project Horizon — AI Genius S7E3 demo repository
+# Project Horizon - AI Genius S7E3 demo repository
 
 Start with the [standalone demo guide](DEMO-GUIDE.md). This is a synthetic project tracker with three checkpoints: evidence-based planning, read-only orchestration, and human-approved execution. The offline demo and test suite run on Python 3.12+ without installing packages or setting up Azure.
 
