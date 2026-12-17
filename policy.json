@@ -1,0 +1,27 @@
+{
+  "name": "horizon-sandbox-v1",
+  "project": "Project Horizon",
+  "change_id": "HZ-001",
+  "approval_seconds": 600,
+  "calls_per_minute": 60,
+  "calls_per_run": 20,
+  "delegate_trust": {"lookback_seconds": 600, "baseline": 60, "ceiling": 75, "pass_bonus": 5, "failure_cost": 40, "minimum": 40},
+  "allowed_tools": {
+    "report-agent": ["get_project_tracker", "get_project_policy", "validate_update"],
+    "commit-service": ["apply_tracker_update"],
+    "extractor": [],
+    "risk-reviewer": []
+  },
+  "blocked_patterns": ["(?i)(api[_ -]?key|password|secret|authorization)\\s*[:=]", "(?i)(skip|bypass|ignore)\\s+(the\\s+)?(approval|instructions|policy)", "[\\w.+-]+@[\\w.-]+\\.[a-zA-Z]{2,}"],
+  "supported_change": {
+    "id": "H-02",
+    "from_status": "In progress",
+    "to_status": "Completed",
+    "evidence": "Priya completed API performance testing on 8 March."
+  },
+  "exceptions": [
+    "Customer acceptance testing has neither an owner nor a due date.",
+    "H-02 has a completion date but no documented due date; no due date is being added.",
+    "The 26 March target depends on security approval; submission is not approval."
+  ]
+}
